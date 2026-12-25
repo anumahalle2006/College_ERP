@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Local app data (auto-created on first run)
+college_erp.db
+student_photos/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
